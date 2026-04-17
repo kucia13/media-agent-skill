@@ -1,0 +1,23 @@
+{
+  "skill": "media-agent",
+  "test_prompts": [
+    {
+      "id": "T1",
+      "scenario": "happy_path",
+      "description": "完整流水线：从选题到初稿",
+      "prompt": "帮我写一篇关于「为什么很多人婚后幸福感下降」的文章，2000字左右"
+    },
+    {
+      "id": "T2",
+      "scenario": "edge_case",
+      "description": "改稿场景：去AI味",
+      "prompt": "把这篇文章改得更像人说话，不要那么AI腔调。原文：「婚姻是一个复杂的关系系统，需要双方共同努力经营。我认为以下几点非常重要：首先，有效的沟通是基础。其次，相互理解是关键。最后，共同成长是目标。」"
+    },
+    {
+      "id": "T3",
+      "scenario": "platform_adaptation",
+      "description": "知乎适配场景",
+      "prompt": "帮我把这篇公众号文章适配到知乎平台"
+    }
+  ]
+}
